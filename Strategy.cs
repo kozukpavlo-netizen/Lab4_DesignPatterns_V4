@@ -25,3 +25,4 @@ namespace Lab4_Strategy{
             Console.WriteLine($"Ціна з Сезонною знижкою (10%): {order.CalculateTotal(initialPrice)} грн.");
             order.SetStrategy(new PromotionalDiscount());
             Console.WriteLine($"Ціна з Промо-знижкою (20%): {order.CalculateTotal(initialPrice)} грн.");}}}
+            // Оновлений функціонал
